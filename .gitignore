@@ -1,0 +1,25 @@
+# Course data — not redistributed
+#
+# Put the CISC7204 Project 02 Datasets/ folder here before running the pipeline.
+# The eight CSVs are course material and are deliberately excluded from this
+# public repository.
+Datasets/
+data/Datasets/
+Private_Test/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Run artefacts
+*.pkl
+suspected_cheaters.txt
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
